@@ -41,9 +41,3 @@ You can test all endpoints using:
 
 ---
 
-## ▶️ How to Run
-
-1. Clone the repository
-```bash
-git clone https://github.com/YOUR_USERNAME/ai-agent-monitor-api.git
-cd ai-agent-monitor-api
